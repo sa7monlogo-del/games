@@ -1,0 +1,20 @@
+[
+  {
+    "id": "napae",
+    "nama": "Pantai Napae",
+    "deskripsi": "Pantai berpasir putih dengan sunset indah.",
+    "gambar": "assets/Pantai-Napae-berpasir-putih-yang-indah.jpg"
+  },
+  {
+    "id": "lede",
+    "nama": "Bukit Lede",
+    "deskripsi": "Tempat hiking dengan panorama Sabu dari ketinggian.",
+    "gambar": "assets/lede.jpg"
+  },
+  {
+    "id": "kelabba",
+    "nama": "Kelabba Maja",
+    "deskripsi": "Formasi batu unik dan penuh legenda.",
+    "gambar": "assets/kelabba.jpg"
+  }
+]

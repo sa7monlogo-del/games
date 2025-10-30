@@ -1,0 +1,40 @@
+body {
+  font-family: sans-serif;
+  background: #fefbd8;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #00695c;
+}
+
+#wisata-container, #quiz-section, #share-section {
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  max-width: 600px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+.wisata-card {
+  background: #f0f0f0;
+  padding: 15px;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #004d40;
+}
